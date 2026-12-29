@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title><%= title %></title></head>
+<body>
+    <h1>Users</h1>
+    <ul>
+        <% users.forEach(u => { %>
+            <li><%= u.name %> - <%= u.email %></li>
+        <% }) %>
+    </ul>
+    <p><a href="/">Home</a></p>
+</body>
+</html>

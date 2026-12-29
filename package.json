@@ -1,0 +1,30 @@
+{
+    "name": "amanah-nodejs-web-app",
+    "version": "1.0.0",
+    "description": "Node.js web app (legacy stack) for dependency scanning tests.",
+    "main": "src/index.js",
+    "private": true,
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "nodemon src/index.js",
+        "test": "jest"
+    },
+    "dependencies": {
+        "express": "4.17.1",
+        "lodash": "4.17.10",
+        "axios": "0.21.1",
+        "jsonwebtoken": "8.5.0",
+        "mongoose": "5.10.0",
+        "moment": "2.29.0",
+        "ejs": "3.1.5",
+        "node-fetch": "2.6.0",
+        "body-parser": "1.19.0",
+        "cors": "2.8.4",
+        "helmet": "4.6.0"
+    },
+    "devDependencies": {
+        "nodemon": "2.0.7",
+        "jest": "26.6.0",
+        "eslint": "7.18.0"
+    }
+}
